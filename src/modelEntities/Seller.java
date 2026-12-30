@@ -2,7 +2,6 @@ package modelEntities;
 
 import java.io.Serializable;
 import java.time.LocalDate;
-import modelEntities.Department;
 
 public class Seller implements Serializable{
 
