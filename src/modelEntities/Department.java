@@ -1,4 +1,4 @@
-package modelEntites;
+package modelEntities;
 
 import java.io.Serializable;
 
